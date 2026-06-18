@@ -1,0 +1,6 @@
+{
+  "name": "99 Names of Allah",
+  "description": "Learn and memorize the 99 Names of Allah (Asma-ul-Husna) with beautiful, natural ElevenLabs voice recitations, interactive stories, and tanzih/tasbih settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
